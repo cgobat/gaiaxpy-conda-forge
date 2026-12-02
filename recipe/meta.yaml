@@ -27,12 +27,14 @@ requirements:
     - astropy-base >=5.3.3,!=7.0.0,!=7.0.1
     - astroquery
     - fastavro
+    - h5py
     - python-hdfs
     - joblib
     - matplotlib-base
     - numpy >1.23
     - packaging
     - pandas >=1.5.0
+    - pyarrow
     - scipy >=1.10
     - tqdm >=4.66.3
 
